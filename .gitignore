@@ -1,0 +1,9 @@
+*.pkl
+tweets_processed.csv
+.DS_Store
+.vscode/
+venv/
+env/
+.venv/
+.ipynb_*
+__pycache__
